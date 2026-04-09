@@ -1,8 +1,8 @@
+
 const service = document.querySelector(".service");
 const services = document.querySelector(".serviceitem");
 const remove = document.querySelector(".remove");
 const add = document.querySelector(".add");
-
 remove.addEventListener("click", () => {
     service.innerHTML = "<h3> Remove Everything !</h3>";
    
@@ -13,77 +13,76 @@ add.addEventListener("click", () => {
 console.log(services);
 const news = [
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
         title: "News Title 1",
         description: "This is the description for news item 1."
     },
     {
-        image: "image.jpg",
+       image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+       image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+       image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
+        title: "News Title 2",
+        description: "This is the description for news item 2."
+    },
+    {image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+       image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+        image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
+       image: "./Image/image.jpg",
         title: "News Title 2",
         description: "This is the description for news item 2."
     },
     {
-        image: "image.jpg",
-        title: "News Title 2",
-        description: "This is the description for news item 2."
-    },
-    {
-        image: "image.jpg",
+       image: "./Image/image.jpg",
         title: "News Title 3",
         description: "This is the description for news item 3."
     }
